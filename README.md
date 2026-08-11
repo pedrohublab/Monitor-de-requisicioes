@@ -20,6 +20,10 @@ Uma ferramenta profissional de linha de comando desenvolvida em Python para inte
 - **[Rich](https://rich.readthedocs.io/)**: Para formatação e renderização do terminal em tempo real.
 - **JSON & HAR**: Formatos de serialização de saída.
 
+
+<img width="1333" height="786" alt="image" src="https://github.com/user-attachments/assets/acd3b70d-5e04-4f0b-a63b-2f43cea488fe" />
+
+
 ## 📦 Instalação
 
 1. Clone o repositório:
